@@ -1,0 +1,7 @@
+src/
+pkg/
+splix/
+*.pkg.tar.*
+*.pkg.tar.*.sig
+*.log
+.SRCINFO.bak

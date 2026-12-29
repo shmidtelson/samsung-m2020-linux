@@ -1,0 +1,19 @@
+post_install() {
+  cat <<'EOF'
+SpliX is installed.
+
+Samsung M2020 needs the git driver from this recipe on CUPS 2.4.21,
+because the AUR splix 2.0.2 package still reads partial raster lines.
+
+Add a queue with:
+  sudo ./scripts/add-queue.sh
+
+Color Samsung printers also need manufacturer CMS profiles in
+/usr/share/cups/profiles/samsung. The M2020 is monochrome and does not
+need them.
+EOF
+}
+
+post_upgrade() {
+  post_install
+}

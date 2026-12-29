@@ -1,0 +1,32 @@
+pkgbase = splix-git
+	pkgdesc = CUPS drivers for SPL printers, with the CUPS 2.4.21 raster fix
+	pkgver = 2.0.2.r11.g7a679e8
+	pkgrel = 2
+	url = https://github.com/OpenPrinting/splix
+	install = splix.install
+	arch = x86_64
+	license = GPL-2.0-only
+	makedepends = krb5
+	makedepends = git
+	makedepends = flex
+	makedepends = bison
+	makedepends = pkgconf
+	makedepends = cups
+	makedepends = recode
+	depends = libcups
+	depends = cups
+	depends = gcc-libs
+	depends = ghostscript
+	depends = jbigkit
+	optdepends = print-manager: KDE printer settings
+	optdepends = cups-pk-helper: PolicyKit helper for print-manager
+	provides = splix
+	conflicts = splix
+	source = git+https://github.com/OpenPrinting/splix.git#commit=7a679e8edae0b4be3a8392f97538f210988c71f5
+	source = splix-ldflags.patch
+	source = samsung-m2020.usb-quirks
+	sha256sums = SKIP
+	sha256sums = e262082f1eeb3b2c637c0fd85e17ce3e3455c66730ba78417114ff74d0d78704
+	sha256sums = 80893fbac7419cb7e168e6602aac782599fd7ce64bffa6d5c41fa0accdd4ccd1
+
+pkgname = splix-git

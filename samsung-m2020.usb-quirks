@@ -1,0 +1,6 @@
+# Samsung M2020 Series (04e8:3321)
+#
+# CUPS master understands "no-alt-set": skip redundant SET_CONFIGURATION /
+# SET_INTERFACE. CUPS 2.4.21 ignores unknown quirk names, so this file is
+# safe to install now and becomes useful after a CUPS upgrade.
+0x04e8 0x3321 no-alt-set
